@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff4e50, #1e90ff); /* pink-blue gradient */
+  color: #f0f0f0;
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background-color: rgba(136, 14, 79, 0.95); /* darker shade of pink-blue */
+  padding: 15px 0;
+  z-index: 999;
+  transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(96, 0, 63, 1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffd1dc; /* soft pink highlight */
+}
+
+.section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px 60px;
+  text-align: center;
+  background: linear-gradient(145deg, #ff4e50, #1e90ff);
+}
+
+.hero h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 20px 0;
+  color: #eee;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  background-color: #ffd1dc; /* soft pink */
+  color: #000;
+  font-weight: 600;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #1e90ff; /* blue hover */
+  color: #fff;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  max-width: 800px;
+  margin: auto;
+  color: #fff;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+}
